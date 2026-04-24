@@ -66,6 +66,10 @@ with open("data_public_rag.json", "w", encoding='utf8') as f:
     json.dump(data, f, indent=1, ensure_ascii=False)
 ```
 
+## Evaluation
+
+The evaluation script is available in `eval.py`. Please refer to the **User Configuration** section within the script for setup details.
+
 ## Citations
 
 ```
@@ -81,7 +85,3 @@ with open("data_public_rag.json", "w", encoding='utf8') as f:
 ## License
 
 The dataset is released [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](LICENSE) and is intended for benchmarking purposes only.
-
-## TODO
-
-- [ ] Release the evaluation scripts.
